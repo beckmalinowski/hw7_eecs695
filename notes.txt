@@ -1,0 +1,24 @@
+HW7 Notes:
+Goals:
+(a) Get familiar and practice using Ghidra for RE
+(b) Get further practice with reverse engineering binaries
+
+1. prog1.exe
+   Use the steps and tricks we have studied in class to
+   improve the decompiler ouput in ghidra, and get it closer
+   to actual source-level code to make RE easier.
+   Your task is to make the changes necessary to get your
+   decompiler output match my output closely
+   (given to you in prog1_ref_image.pdf).
+   Change the name of the function with your first-name/last-name.
+   
+2. bin1
+   Goal is to determine or guess the password.
+   Execution Format: $ ./bin1 <password>
+   Correct output: "password OK"
+
+3. bin2
+   Goal is to get the program to reveal the "flag".
+   Note that this is a 32-bit x86 program.
+   Execution format: $ ./bin2
+   Desired output: "flag{......}"
